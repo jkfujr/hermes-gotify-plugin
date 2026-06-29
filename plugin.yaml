@@ -1,0 +1,20 @@
+name: gotify
+version: 1.0.0
+description: >
+  Gotify push notification plugin for Hermes Agent.
+  Send, read, and delete messages via Gotify server.
+provides_tools:
+  - gotify_send
+  - gotify_get_messages
+  - gotify_delete_message
+  - gotify_delete_all_messages
+requires_env:
+  - name: GOTIFY_URL
+    description: "Gotify server base URL (e.g. http://localhost:8080)"
+  - name: GOTIFY_APP_TOKEN
+    description: "Gotify application token (for sending messages)"
+    secret: true
+  - name: GOTIFY_CLIENT_TOKEN
+    description: "Gotify client token (for reading/deleting messages)"
+    secret: true
+author: jkfujr
