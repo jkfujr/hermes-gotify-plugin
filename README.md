@@ -11,6 +11,10 @@
 | `gotify_delete_message` | Delete a single message by ID | clientToken |
 | `gotify_delete_all_messages` | Delete all messages (optionally by app) | clientToken |
 
+## X/Twitter companion
+
+When a push-notification workflow also needs X/Twitter monitoring, account reading, or explicitly enabled posting, pair this plugin with [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet). Keep Gotify delivery in this plugin, then use Hermes Tweet for the X/Twitter context behind alerts.
+
 ## Installation
 
 ```bash
